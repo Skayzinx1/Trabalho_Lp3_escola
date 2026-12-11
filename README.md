@@ -104,4 +104,4 @@ Também é possível criar uma conta nova pela página **Cadastre-se**. Toda con
 
 ### Login com Google
 
-O botão **"Fazer login com o Google"** só funciona em `http://localhost` e só para os e-mails cadastrados como **usuários de teste** no Google Cloud do projeto. Para os outros, use o login com e-mail e senha.
+O botão **"Fazer login com o Google"** só funciona em `http://localhost` e só para os e-mails cadastrados como **usuários de teste** no Google do projeto. Para os outros, use o login com e-mail e senha.
